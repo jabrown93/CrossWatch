@@ -1,6 +1,6 @@
 services:
   crosswatch:
-    image: ghcr.io/jabrown93/crosswatch:latest@sha256:81776f6e9fa3bc2a12daa83eb281b0cfb78b256cd8659b7b567985e6de954df4
+    image: ghcr.io/jabrown93/crosswatch:latest@sha256:c019a5ba1e46121fc2faa2ce089b58125c843aa210622fb3aacf2418b9825094
     container_name: crosswatch
     ports:
       - "${CROSSWATCH_PORT:-8787}:8787"
