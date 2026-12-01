@@ -1,6 +1,6 @@
 fastapi==0.165.0
 pydantic==2.14.4
-uvicorn==0.54.0
+uvicorn==0.55.0
 requests==2.34.2
 plexapi==4.18.3
 websocket-client==1.9.2
