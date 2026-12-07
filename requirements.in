@@ -7,7 +7,7 @@ websocket-client==1.9.2
 websockets==17.4
 python-multipart==0.0.34
 packaging==26.4
-cryptography==51.0.0
+cryptography==51.0.1
 defusedxml==0.7.1
 authlib==1.9.11
 qrcode==8.2
