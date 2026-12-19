@@ -5,7 +5,7 @@
 # runs as root, so we use it only to install dependencies. Nothing from
 # this stage ships except the venv and a few data files copied below.
 # =====================================================================
-FROM dhi.io/python:3.15.3-alpine-dev@sha256:668c88364a07b8e2f8e085bb791ee7e04185c861db623ef00b13d7a2232583d6 AS builder
+FROM dhi.io/python:3.15.3-alpine-dev@sha256:73d8cf8b4b84ef2734471952568e3939f65b84caf800d0f4be74d776c256d599 AS builder
 
 USER root
 
