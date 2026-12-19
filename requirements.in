@@ -10,6 +10,6 @@ packaging==26.4
 cryptography==51.0.1
 defusedxml==0.7.1
 authlib==1.9.12
-qrcode==8.3
+qrcode==8.3.1
 rich==15.0.0
 typer==0.29.4
