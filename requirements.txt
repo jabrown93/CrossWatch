@@ -576,9 +576,9 @@ pygments==2.21.0 \
     --hash=sha256:2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9 \
     --hash=sha256:610ca751c9bc2492b38eb9a38a7fbc93edbbb2d7182edaf34e66ae493dee5c8c
     # via rich
-python-multipart==0.0.35 \
-    --hash=sha256:1c111bf3bc0581c29af572ebc35a280f61b655d973c25e17711b2b220714c7fa \
-    --hash=sha256:86f89438d8d34a063fb1cc39473cbfdc10795ac9abdfc6be5f45f7c9374f8730
+python-multipart==0.0.36 \
+    --hash=sha256:3468d7e9f2d72ccd7d649b99318df3253de0b4c67f2a6db83fd5f40a01d63dcd \
+    --hash=sha256:e6d7a974551954caacf5ac128d33f7908a36c75e703eeb532a2a65184ed17e80
     # via -r requirements.in
 qrcode==8.3.1 \
     --hash=sha256:1cfeaea9b4412af65ed8a9975473e892d00e6e2fee81fa1ba2d4c6e75a103760 \
