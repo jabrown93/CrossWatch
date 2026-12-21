@@ -1,3 +1,5 @@
+## [1.3.37](https://github.com/jabrown93/CrossWatch/compare/v1.3.36...v1.3.37) (2026-12-21)
+
 ## [1.3.36](https://github.com/jabrown93/CrossWatch/compare/v1.3.35...v1.3.36) (2026-12-15)
 
 ## [1.3.35](https://github.com/jabrown93/CrossWatch/compare/v1.3.34...v1.3.35) (2026-12-07)
