@@ -16,9 +16,9 @@ anyio==4.16.0 \
     # via
     #   fastapi
     #   starlette
-authlib==1.9.12 \
-    --hash=sha256:a280b16ca395aedf037c8e0137349f2302369a8f0b07b66cf184c9b10f7108e0 \
-    --hash=sha256:b963a6dec9d0412ec1566432083d2772c7b06e6fc617192043381a031386b44e
+authlib==1.10.0 \
+    --hash=sha256:6bd720624b7c8ff9ac2bf31ef88d7e957be6f2f0feccea5062a0aae713abe701 \
+    --hash=sha256:8c233b38d02c2fbae1da0c88b57f7b2333b433e25f930e06468d96f9c6570db7
     # via -r requirements.in
 certifi==2026.11.20 \
     --hash=sha256:7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f \
