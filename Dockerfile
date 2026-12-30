@@ -5,7 +5,7 @@
 # runs as root, so we use it only to install dependencies. Nothing from
 # this stage ships except the venv and a few data files copied below.
 # =====================================================================
-FROM dhi.io/python:3.15.3-alpine-dev@sha256:46232582ea5002cedab0ee484f59b9d9a2d43f043c692143e5b42c84f53d583c AS builder
+FROM dhi.io/python:3.15.3-alpine-dev@sha256:781057a55f45b423a517d64b1051aacc4a78223f8a7c6a0f928a8fef0e64ba85 AS builder
 
 USER root
 
@@ -42,7 +42,7 @@ RUN printf '%s' "${APP_VERSION}" > /VERSION && chmod 0444 /VERSION
 # runs as a fixed nonroot user. Only COPY/ENV/metadata are possible here
 # -- no RUN. Dependencies and data are brought in from the builder.
 # =====================================================================
-FROM dhi.io/python:3.15.3-alpine@sha256:276e11faae4ab7e9be40834080639717b74fac6603c9d3821af0cdc0a563b647
+FROM dhi.io/python:3.15.3-alpine@sha256:cfe9265f0f2d394d0e7efbaae0b9aa704bb62b644457d1d6180dc8d3a519a3cd
 
 # Section 11 of the CrossWatch Source Available License forbids implying that a
 # modified version is endorsed by the Copyright Holder, so the description says
