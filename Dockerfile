@@ -42,7 +42,7 @@ RUN printf '%s' "${APP_VERSION}" > /VERSION && chmod 0444 /VERSION
 # runs as a fixed nonroot user. Only COPY/ENV/metadata are possible here
 # -- no RUN. Dependencies and data are brought in from the builder.
 # =====================================================================
-FROM dhi.io/python:3.15.3-alpine@sha256:28e550f901b1cbfab40c7695ab07f1ca4b523e5307387b5a59432f3fc422b250
+FROM dhi.io/python:3.15.3-alpine@sha256:276e11faae4ab7e9be40834080639717b74fac6603c9d3821af0cdc0a563b647
 
 # Section 11 of the CrossWatch Source Available License forbids implying that a
 # modified version is endorsed by the Copyright Holder, so the description says
