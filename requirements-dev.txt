@@ -847,9 +847,9 @@ starlette==1.11.2 \
     --hash=sha256:1b1fea89bb142be4c71d5f5570ad4f113a418c5909c5bb351a69a041a4cd89dc \
     --hash=sha256:90b90d0111f9dee1411d613b4a57efb31e6cd8c3f506efddd5f7b15dd32e1aa1
     # via fastapi
-typer==0.30.2 \
-    --hash=sha256:9eea53e03882723811e797ce1de4b0696ae2a6bb01987de4f92c482eae3e1069 \
-    --hash=sha256:fdd6062826eb0e78164cb7f6581feebdeb83b04ed4aa56feb6410005a21813fe
+typer==0.30.3 \
+    --hash=sha256:f2d15aae126778b54fdd28ad795618b9c7d62df6b81ced20125ed9c77703e2cd \
+    --hash=sha256:fff2bdd2c6e32764c61227ce9c3a631a94af0d049e8a4f01fef528ab5314b9b4
     # via -r requirements.in
 typing-extensions==4.16.0 \
     --hash=sha256:481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8 \
